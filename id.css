@@ -1,0 +1,122 @@
+                     
+
+ /* Background */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0px;
+  padding: 0px;
+}
+
+/* Form */
+form {
+  width: 100%;
+  margin-top: 20px;
+  max-width: 230px;  /* small size */
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  border: 1px solid #eee;
+  animation: fadeIn 0.7s ease-in-out;
+  margin-bottom: 30px; /* space for generated card */
+}
+
+form h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  font-size: 18px;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+/* Input box */
+.box {
+  margin-bottom: 10px;
+}
+
+.box input {
+  width: 200px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.box input:focus {
+  border-color: #c33764;
+  box-shadow: 0 0 6px rgba(195,55,100,0.5);
+  outline: none;
+}
+
+/* Button */
+button {
+  width: 210px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #dd2476, #ff512f);
+  transform: scale(1.02);
+}
+
+/* ID Card */
+#show {
+  width: 35%;
+  max-width: 300px;
+  display: none; /* hidden until generated */
+}
+
+.id-card {
+  background: #fff;
+  margin: 15px;
+  padding: 5px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.id-card h2 {
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.id-card p {
+  margin: 6px 0;
+  font-size: 12px;
+  color: #444;
+}
+
+.photo-container {
+  margin-top: 12px;
+}
+
+.photo-container img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
